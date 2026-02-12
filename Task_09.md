@@ -4,8 +4,10 @@
 
  Test Script (Python)
         ↓
+
  Selenium WebDriver
         ↓
+
  Browser Driver (Gecko Driver / Chrome Driver)
         ↓
  Real Browser (Firefox / Chrome / Edge)
