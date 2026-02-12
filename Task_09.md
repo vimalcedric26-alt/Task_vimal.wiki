@@ -3,15 +3,16 @@
 **Architecture Diagram (Logical Flow)**
 
  Test Script (Python)
-        ↓
 
+        ↓
  Selenium WebDriver
-        ↓
-
- Browser Driver (Gecko Driver / Chrome Driver)
 
         ↓
- Real Browser (Firefox / Chrome / Edge)
+Browser Driver (Gecko Driver / Chrome Driver)
+
+        ↓
+Real Browser (Firefox / Chrome / Edge)
+
         ↓
  Browser Rendering
 
@@ -52,9 +53,9 @@ send commands through WebDriver to browser drivers using the W3C protocol,
 which then communicate with the browser to perform actions and return responses.
 
 **Significance of Python Virtual Environment(venv)**
-Its own Python interpreter
-Its own installed packages without affecting the global Python installation
-Its own dependencies and versions,ensuring dependencies for one project do not interfere with other
-It is easy to share of projects with others,without worrying about dependencies
+Its own Python interpreter,
+Its own installed packages without affecting the global Python installation,
+Its own dependencies and versions,ensuring dependencies for one project do not interfere with other,
+It is easy to share of projects with others,without worrying about dependencies.
 
 
