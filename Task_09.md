@@ -34,7 +34,7 @@ Executes the command
 Interacts with Document Object Model (DOM)
 Sends response back
 
-**Browser → Browser Driver → WebDriver → Test Script**
+Browser→ Browser Driver → WebDriver → Test Script
 Python scripts sends request to Selenium
 Selenium converts to JSON
 GeckoDriver receives JSON
@@ -42,11 +42,11 @@ Firefox opens the URL
 Response sent back
 Selenium confirms success
 
-selenium 3 - uses JSON Wire Protocol
-**Test → WebDriver → JSON Wire Protocol → Browser Driver → Browser**
+selenium 3 - uses JSON Wire Protocol :
+Test → WebDriver → JSON Wire Protocol → Browser Driver → Browser
 
-selenium 4 -No JSON Protocol
-**Test → WebDriver → W3C WebDriver Protocol → Browser Driver → Browser**
+selenium 4 -No JSON Protocol :
+Test → WebDriver → W3C WebDriver Protocol → Browser Driver → Browser
 
 Selenium WebDriver follows a client-server architecture where test scripts
 send commands through WebDriver to browser drivers using the W3C protocol,
