@@ -96,6 +96,8 @@ SELECT * FROM ratings;*/
     FOREIGN KEY (movie_id) REFERENCES movies(movie_id) ON DELETE CASCADE
 );*/
 -- show TABLES;
+-- Multiple media
+
 /*INSERT INTO media (movie_id, media_type, media_url)
 VALUES 
 (1, 'image', 'inception_poster.jpg'),
@@ -114,31 +116,39 @@ CREATE TABLE person_skills (
     FOREIGN KEY (person_id) REFERENCES persons(person_id) ON DELETE CASCADE,
     FOREIGN KEY (skill_id) REFERENCES skills(skill_id) ON DELETE CASCADE
 );*/
-/*INSERT INTO skills (skill_name) VALUES ('Acting'), ('Singing');   #
+
+-- Multiple media
+
+/*INSERT INTO skills (skill_name) VALUES ('Acting'), ('Singing');
 
 INSERT INTO person_skills (person_id, skill_id)
 VALUES (1, 1), (1, 2);*/
 /*SELECT 
     m.title,
-    me.media_type,# multiple media
+    me.media_type,
     me.media_url
 FROM media me
 JOIN movies m ON me.movie_id = m.movie_id;*/
+
+-- Multiple skills
 /*SELECT 
     p.name,
     s.skill_name
 FROM person_skills ps
 JOIN persons p ON ps.person_id = p.person_id
-JOIN skills s ON ps.skill_id = s.skill_id;               # multiple skills)
+JOIN skills s ON ps.skill_id = s.skill_id;*/
+
+-- Multiple roles
 /*SELECT 
-    p.name,                                                # Multiple roles
+    p.name,   
     s.skill_name
 FROM person_skills ps
 JOIN persons p ON ps.person_id = p.person_id
 JOIN skills s ON ps.skill_id = s.skill_id;*/
 
+-- Multiple roles in single movie
 /*SELECT 
-    m.title,                                              # multiple roles in single movie
+    m.title,  # multiple roles in single movie
     p.name,
     r.role_name,
     mp.character_name
