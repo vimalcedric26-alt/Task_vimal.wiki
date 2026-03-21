@@ -81,10 +81,69 @@ FROM movie_person mp
 JOIN movies m ON mp.movie_id = m.movie_id
 JOIN persons p ON mp.person_id = p.person_id
 JOIN roles r ON mp.role_id = r.role_id;*/
-INSERT INTO users (username) VALUES ('vimal');
+/*INSERT INTO users (username) VALUES ('vimal');
 
 INSERT INTO ratings (user_id, movie_id, rating)
 VALUES (1, 1, 9.0);
 
-SELECT * FROM ratings;
-<img width="2544" height="1506" alt="Screenshot IMDB" src="https://github.com/user-attachments/assets/467b86d8-553a-4a63-b463-d6b14548b409" />
+SELECT * FROM ratings;*/
+/*CREATE TABLE media (
+    media_id INT AUTO_INCREMENT PRIMARY KEY,
+    movie_id INT,
+    media_type ENUM('image', 'video'),
+    media_url VARCHAR(500),
+    
+    FOREIGN KEY (movie_id) REFERENCES movies(movie_id) ON DELETE CASCADE
+);*/
+-- show TABLES;
+/*INSERT INTO media (movie_id, media_type, media_url)
+VALUES 
+(1, 'image', 'inception_poster.jpg'),
+(1, 'video', 'inception_trailer.mp4');*/
+/*CREATE TABLE skills (
+    skill_id INT AUTO_INCREMENT PRIMARY KEY,
+    skill_name VARCHAR(100) UNIQUE
+);
+
+CREATE TABLE person_skills (
+    person_id INT,
+    skill_id INT,
+
+    PRIMARY KEY (person_id, skill_id),
+
+    FOREIGN KEY (person_id) REFERENCES persons(person_id) ON DELETE CASCADE,
+    FOREIGN KEY (skill_id) REFERENCES skills(skill_id) ON DELETE CASCADE
+);*/
+/*INSERT INTO skills (skill_name) VALUES ('Acting'), ('Singing');   #
+
+INSERT INTO person_skills (person_id, skill_id)
+VALUES (1, 1), (1, 2);*/
+/*SELECT 
+    m.title,
+    me.media_type,# multiple media
+    me.media_url
+FROM media me
+JOIN movies m ON me.movie_id = m.movie_id;*/
+/*SELECT 
+    p.name,
+    s.skill_name
+FROM person_skills ps
+JOIN persons p ON ps.person_id = p.person_id
+JOIN skills s ON ps.skill_id = s.skill_id;               # multiple skills)
+/*SELECT 
+    p.name,                                                # Multiple roles
+    s.skill_name
+FROM person_skills ps
+JOIN persons p ON ps.person_id = p.person_id
+JOIN skills s ON ps.skill_id = s.skill_id;*/
+
+/*SELECT 
+    m.title,                                              # multiple roles in single movie
+    p.name,
+    r.role_name,
+    mp.character_name
+FROM movie_person mp
+JOIN movies m ON mp.movie_id = m.movie_id
+JOIN persons p ON mp.person_id = p.person_id
+JOIN roles r ON mp.role_id = r.role_id
+ORDER BY m.title, p.name;*/
