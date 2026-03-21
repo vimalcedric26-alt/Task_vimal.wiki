@@ -1,0 +1,90 @@
+
+-- show DATABASES;
+-- create database IMDB;
+-- use imdb;
+-- show TABLES;
+/*CREATE TABLE movies (
+    movie_id INT AUTO_INCREMENT PRIMARY KEY,
+    title VARCHAR(255) NOT NULL,
+    release_year YEAR,
+    duration INT, -- in minutes
+    language VARCHAR(50)
+);*/
+/*CREATE TABLE persons (
+    person_id INT AUTO_INCREMENT PRIMARY KEY,
+    name VARCHAR(255) NOT NULL,
+    birth_date DATE
+);*/
+/*CREATE TABLE ROLES (
+   role_id INT AUTO_INCREMENT PRIMARY KEY,
+   role_name VARCHAR(50) UNIQUE
+);*/
+/*CREATE TABLE movie_person (
+    movie_id INT,
+    person_id INT,
+    role_id INT,
+    character_name VARCHAR(255),
+
+    PRIMARY KEY (movie_id, person_id, role_id),
+
+    FOREIGN KEY (movie_id) REFERENCES movies(movie_id),
+    FOREIGN KEY (person_id) REFERENCES persons(person_id),
+    FOREIGN KEY (role_id) REFERENCES roles(role_id)
+);*/
+/*CREATE TABLE genres (
+    genre_id INT AUTO_INCREMENT PRIMARY KEY,
+    genre_name VARCHAR(100) UNIQUE
+);*/
+/*CREATE TABLE movie_genres (
+    movie_id INT,
+    genre_id INT,
+
+    PRIMARY KEY (movie_id, genre_id),
+
+    FOREIGN KEY (movie_id) REFERENCES movies(movie_id),
+    FOREIGN KEY (genre_id) REFERENCES genres(genre_id)
+);*/
+/*CREATE TABLE users (
+    user_id INT AUTO_INCREMENT PRIMARY KEY,
+    username VARCHAR(100) UNIQUE,
+    email VARCHAR(255)
+);*/
+/*CREATE TABLE ratings (
+    rating_id INT AUTO_INCREMENT PRIMARY KEY,
+    user_id INT,
+    movie_id INT,
+    rating DECIMAL(2,1), -- e.g. 8.5
+    review TEXT,
+
+    FOREIGN KEY (user_id) REFERENCES users(user_id),
+    FOREIGN KEY (movie_id) REFERENCES movies(movie_id)
+);*/
+/*INSERT INTO movies (title, release_year, duration, language)
+VALUES ('Inception', 2010, 148, 'English');
+
+INSERT INTO persons (name) VALUES ('Leonardo DiCaprio');
+
+INSERT INTO roles (role_name) VALUES ('Actor');
+
+INSERT INTO movie_person (movie_id, person_id, role_id, character_name)
+VALUES (1, 1, 1, 'Cobb');
+-- SHOW CREATE TABLE movie_person;*/
+-- SELECT * FROM movies;
+-- SELECT * FROM persons;
+-- SELECT * FROM movie_person;
+/*SELECT 
+    m.title,
+    p.name,
+    r.role_name,
+    mp.character_name
+FROM movie_person mp
+JOIN movies m ON mp.movie_id = m.movie_id
+JOIN persons p ON mp.person_id = p.person_id
+JOIN roles r ON mp.role_id = r.role_id;*/
+INSERT INTO users (username) VALUES ('vimal');
+
+INSERT INTO ratings (user_id, movie_id, rating)
+VALUES (1, 1, 9.0);
+
+SELECT * FROM ratings;
+<img width="2544" height="1506" alt="Screenshot IMDB" src="https://github.com/user-attachments/assets/467b86d8-553a-4a63-b463-d6b14548b409" />
